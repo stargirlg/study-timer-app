@@ -1,5 +1,5 @@
 # study-timer-app
-Cute Pomodoro timer with bunny theme 🐰🌸
+Pomodoro timer  🐰🌸
 🐰 Study Timer App
 
 A cute baby pink Pomodoro timer built using Python Tkinter.
